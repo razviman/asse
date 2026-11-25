@@ -1,0 +1,9 @@
+bin/
+obj/
+.idea/
+*.user
+*.suo
+*.sqlite
+*.db
+TestResults/
+coverage-report/

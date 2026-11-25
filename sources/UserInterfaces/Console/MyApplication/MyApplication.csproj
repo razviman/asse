@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\..\DataLayer\DataAccesLibrary\DataAccesLibrary.csproj" />
+      <ProjectReference Include="..\..\..\DomainLayer\DomainModel\DomainModel\DomainModel.csproj" />
+      <ProjectReference Include="..\..\..\DomainLayer\ServiceLayer\ServiceLayer\ServiceLayer.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="log4net" Version="3.6.0" />
+      <PackageReference Include="Microsoft.Data.Sqlite" Version="9.0.0" />
+    </ItemGroup>
+
+</Project>
