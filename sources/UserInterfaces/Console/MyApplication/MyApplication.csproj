@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
         <OutputType>Exe</OutputType>
@@ -15,7 +15,11 @@
 
     <ItemGroup>
       <PackageReference Include="log4net" Version="3.6.0" />
-      <PackageReference Include="Microsoft.Data.Sqlite" Version="9.0.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Update="appsettings.json" CopyToOutputDirectory="PreserveNewest" />
+      <None Update="log4net.config" CopyToOutputDirectory="PreserveNewest" />
     </ItemGroup>
 
 </Project>
